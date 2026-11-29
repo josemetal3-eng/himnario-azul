@@ -1,0 +1,22 @@
+HIMNARIO AZUL - PAQUETE PWA VERSIÓN 4
+
+CONTENIDO
+- index.html: Himnario Azul versión 4.
+- manifest.webmanifest: nombre, icono y modo de instalación.
+- service-worker.js: almacenamiento en caché para abrir el himnario sin conexión.
+- icons/: iconos de la aplicación.
+
+IMPORTANTE
+Este paquete todavía NO es un APK ni un AAB.
+Para instalarlo como PWA y generar después el paquete Android de Google Play,
+primero hay que publicarlo en una dirección HTTPS. PWABuilder puede empaquetar
+una PWA publicada y accesible mediante HTTPS.
+
+PRIMERA PRUEBA
+Después de publicar el sitio:
+1. Abrir la dirección HTTPS en Chrome para Android.
+2. Esperar a que cargue completamente una vez con Internet.
+3. Usar el menú de Chrome > Instalar aplicación (o Añadir a pantalla principal).
+4. Abrirla una vez y probar el modo avión.
+
+Nota: el primer acceso requiere Internet para descargar y guardar el contenido.
