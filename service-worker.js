@@ -1,4 +1,4 @@
-const CACHE_NAME = 'himnario-azul-v4-shell-1';
+const CACHE_NAME = 'himnario-azul-v4-shell-2';
 const APP_FILES = [
   './',
   './index.html',
